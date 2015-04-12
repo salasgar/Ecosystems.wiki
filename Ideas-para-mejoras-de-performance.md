@@ -1,0 +1,1 @@
+* No renumerar todos los organisms cada vez que nazca uno nuevo. Ir creando una lista de organismos nacidos y añadirla al final de la iteración.
