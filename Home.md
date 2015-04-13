@@ -1,5 +1,4 @@
-# Welcome to the Ecosystems wiki!
+# TODO list
 
-https://github.com/salasgar/Ecosystems/wiki/TODO-list
-
-https://github.com/salasgar/Ecosystems/wiki/Ideas-para-mejoras-de-performance
+* Crear primera versión de cuadraditos en la GUI, que sirva para hacer debug en el resto del programa (saber si se mueven, etc). (EMILIO)
+* Crear interfaz con el usuario (EMILIO)
