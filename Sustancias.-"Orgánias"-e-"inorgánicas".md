@@ -9,7 +9,9 @@ Hay tres tipos de sustancias:
 ¿Cómo hacemos esto? 
 
 Una opción es definirlas como sustancias diferentes: 
+
 WATER para el agua que hay en el biotopo
+
 WATER_RESERVE para el agua que hay dentro de los organismos
 
 Es decir, programarlas como conceptos diferentes:
