@@ -12,3 +12,7 @@ B) Un individuo puede ser hermafrodita, es decir, tener las dos capacidades (pue
 Comprobaremos cómo los organismos evolucionan para tener un nivel de tolerancia mayor como machos que como hembras.
 
 C) ¿Por qué la selección natural ha hecho que en la mayoría de las especies no haya organismos hermafroditas? Para intentar encontrar la respuesta, estableceremos que tener órganos sexuales masculinos tiene un coste energético (tanto para crearlos como para mantenerlos) y tener órganos femeninos, también. De manera que un organismo que tenga las dos capacidades tendrá que gastar el doble en mantener dichas capacidades, lo cual es un problema en épocas de escasez. Veremos si los organismos evolucionan para tener sólo una de las dos capacidades, ninguna (eso no creo que pase, jeje) o las dos.
+
+EXPERIMENTO 2. COMPETENCIA POR LA LUZ:
+
+La cantidad de luz del sol que llega al suelo vendrá dada por una función que irá variando según parámetros aleatorios (las nubes), según parámetros cíclicos (las estaciones del año) y según la latitud. Pero no estableceremos cuánta luz llega a cada **punto** del biotopo, sino a cada **zona** del biotopo. Cuando una planta actúe, podrá absorver cierto porcentaje de la luz que llega a su zona, dejando el resto para las otras plantas que vivan en su misma zona. Las plantas más viejas son las primeras en actuar, de manera que siempre son las que más luz tienen a su disposición. Cuando una planta vieja muere, alguna de las otras de la misma zona ocupará su puesto.
