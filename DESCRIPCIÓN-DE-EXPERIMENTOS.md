@@ -6,7 +6,9 @@ Aclaración: Cada organismo podrá ser masculino o femenino. El masculino le pas
 
 Variantes: 
 
-A) Un individuo puede ser hermafrodita, es decir, tener las dos capacidades (puede funcionar como hembra o como macho). Puede tener un **nivel de tolerancia** como macho y otro **nivel de tolerancia** diferente como hembra.
+A) Cuando un organismo dé a luz, tendrá cierta probabilidad de tener una hija y cierta probabilidad de tener un hijo. ¿Cuál será la "probabilidad óptima" a la que se llegará por selección natural?
+
+B) Un individuo puede ser hermafrodita, es decir, tener las dos capacidades (puede funcionar como hembra o como macho). Puede tener un **nivel de tolerancia** como macho y otro **nivel de tolerancia** diferente como hembra.
 Comprobaremos cómo los organismos evolucionan para tener un nivel de tolerancia mayor como machos que como hembras.
 
-B) Cuando un organismo dé a luz, tendrá cierta probabilidad de tener una hija y cierta probabilidad de tener un hijo. ¿Cuál será la "probabilidad óptima" a la que se llegará por selección natural?
+C) ¿Por qué la selección natural ha hecho que en la mayoría de las especies no haya organismos hermafroditas? Para intentar encontrar la respuesta, estableceremos que tener órganos sexuales masculinos tiene un coste energético (tanto para crearlos como para mantenerlos) y tener órganos femeninos, también. De manera que un organismo que tenga las dos capacidades tendrá que gastar el doble en mantener dichas capacidades, lo cual es un problema en épocas de escasez.
