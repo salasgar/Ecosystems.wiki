@@ -5,3 +5,6 @@
 * Crear la gestión de sustancias en el Biotopo (Salas)  ***** IN PROGRES!!!!! *****
 Estoy en ello, pero tardaré varios días. Cuando esté legible te aviso.
 * Crear la gestión de sustancias en los Organismos
+* Decidir qué experimento implementamos primero
+* Implementar la depredación (¿EMILIO?)
+* Implementar la reproducción asexual por bipartición (¿EMILIO?)
