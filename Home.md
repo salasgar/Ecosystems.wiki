@@ -8,3 +8,4 @@ Estoy en ello, pero tardaré varios días. Cuando esté legible te aviso.
 * Decidir qué experimento implementamos primero
 * Implementar la depredación (¿EMILIO?)
 * Implementar la reproducción asexual por bipartición (¿EMILIO?)
+* Juntar cosas de initial_settings.py, Experiment.py y ecosystem_mail.py en la clase Experiment  (¿EMILIO?)
