@@ -1,3 +1,3 @@
-Propongo que un experimento sea un fichero JSON: http://es.wikipedia.org/wiki/JSON
+Propongo que un experimento sea un diccionario.
 
 # Experimento 1
