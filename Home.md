@@ -1,6 +1,6 @@
 # TODO list
 
-* Crear primera versión de cuadraditos en la GUI, que sirva para hacer debug en el resto del programa (saber si se mueven, etc). (EMILIO)
+* Crear primera versión de cuadraditos en la GUI, que sirva para hacer debug en el resto del programa (saber si se mueven, etc). (EMILIO) DONE.
 * Crear interfaz con el usuario (EMILIO)
 * Crear la gestión de sustancias en el Biotopo (Salas)  ***** IN PROGRES!!!!! *****
 Estoy en ello, pero tardaré varios días. Cuando esté legible te aviso.
