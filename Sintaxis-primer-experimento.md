@@ -1,6 +1,5 @@
 Propongo que un experimento sea un fichero JSON: http://es.wikipedia.org/wiki/JSON
 e.g.
-> ``
 {"menu": {
    "id": "file",
    "value": "File",
@@ -13,4 +12,5 @@ e.g.
    }
  }
 }
-< ``
+
+# Experimento 1
