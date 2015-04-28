@@ -8,7 +8,7 @@ Entonces organism.speed toma un valor según la distribución adecuada.
 
 # Experimento 1
 
-Nota: ¿cómo se hacen indents en la wiki?
+Nota: ¿cómo se hacen indents en la wiki?  ¿? No lo sé
 {'biotope': {},
  'organisms': {'category_a' : {'category': 'Plants',
                                'number_of_organisms': fixed(10),
