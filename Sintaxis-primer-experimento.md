@@ -32,12 +32,7 @@ Nota: ¿cómo se hacen indents en la wiki?  ¿? No lo sé
   # Los 'outlays' es la cantidad de energía que cualquier organismo gasta en cada una de las acciones de su vida
   # diaria, en función de sus genes:
 
-  'outlays': {'living': linear_func{     # 'living' es la acción que consiste simplemente en mantenerse vivo
-                            'terms': [{'parameter': 'strength', 'coefficient': 1.0}, 
-                                      {'parameter': 'photosynthesis_capacity', 'coefficient': -1.0},
-                                      {'parameter': 'speed', 'coefficient': 2.0}, # En las plantas, speed=0
-                                      {'parameter': None, 'coefficient': 5.0}]}
-              'hunting': linear_func{
+  'outlays': {'hunting': linear_func{
                             'terms': [{'parameter': 'strength', 'coefficient': 3.0}, 
                                       {'parameter': 'speed', 'coefficient': 0.2}, 
                                       {'parameter': None, 'coefficient': 5.0}]}
@@ -50,6 +45,11 @@ Nota: ¿cómo se hacen indents en la wiki?  ¿? No lo sé
                             'terms': [{'parameter': 'strength', 'coefficient': 3.0}, 
                                       {'parameter': 'photosynthesis_capacity', 'coefficient': 3.0}, 
                                       {'parameter': 'speed', 'coefficient': 3.0}, 
+                                      {'parameter': None, 'coefficient': 5.0}]},
+              'living': linear_func{     # 'living' es la acción que consiste simplemente en mantenerse vivo
+                            'terms': [{'parameter': 'strength', 'coefficient': 1.0}, 
+                                      {'parameter': 'photosynthesis_capacity', 'coefficient': -1.0},
+                                      {'parameter': 'speed', 'coefficient': 2.0}, # En las plantas, speed=0
                                       {'parameter': None, 'coefficient': 5.0}]}
               },
   'constraints': {
