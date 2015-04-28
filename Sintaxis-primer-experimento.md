@@ -9,6 +9,9 @@ Entonces organism.speed toma un valor según la distribución adecuada.
 # Experimento 1
 
 Nota: ¿cómo se hacen indents en la wiki?  ¿? No lo sé
+
+#### He compartido una carpeta de Dropbox para dejar archivos que tengan que ver con el proyecto Ecosystems, pero que no dependan de la rama en la que estemos en ese momento, sino que sean independientes de la rama. Te he dejado un archivo comentando el siguiente código:
+
 {'biotope': {},
  'organisms': {'category_a' : {'category': 'Plants',
                                'number_of_organisms': fixed(10),
@@ -58,6 +61,24 @@ Nota: ¿cómo se hacen indents en la wiki?  ¿? No lo sé
                          (aquí habría que expresar de alguna manera que la condición para que un bicho se pueda comer a otro es que la fuerza (strength) del primero sea mayor que la del segundo)
                    }
                }
+
+  'mutability': {
+	'strength': {
+		'increments': gaussian(mean=0, variance=0.01)
+		'allowed_interval': [0, 'infinity']
+		},
+	'photosynthesis_capacity': {
+		'increments': gaussian(mean=0, variance=0.01)
+		},
+	'speed':
+		'increments': gaussian(mean=0, variance=0.001)
+		'allowed_interval': [0, 'infinity']
+
+		}
+  	}
+
+
+}
 
 
 }
