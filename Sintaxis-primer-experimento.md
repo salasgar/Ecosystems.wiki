@@ -33,9 +33,18 @@ Nota: ¿cómo se hacen indents en la wiki?  ¿? No lo sé
                                       {'parameter': 'photosynthesis_capacity', 'coefficient': 25.0}, 
                                       {'parameter': 'speed', 'coefficient': 5.0}, 
                                       {'parameter': None, 'coefficient': 1.0}]}
-          
+              'procreating': linear_func{
+                            'terms': [{'parameter': 'strength', 'coefficient': 3.0}, 
+                                      {'parameter': 'photosynthesis_capacity', 'coefficient': 3.0}, 
+                                      {'parameter': 'speed', 'coefficient': 3.0}, 
+                                      {'parameter': None, 'coefficient': 5.0}]}
+              },
+  'constraints': {
+              'hunting': {
+                   'comparison': {
+                         (aquí habría que expresar de alguna manera que la condición para que un bicho se pueda comer a otro es que la fuerza (strength) del primero sea mayor que la del segundo)
+                   }
+               }
 
 
-                                    'photosynthesis_capacity
-  }
 }
