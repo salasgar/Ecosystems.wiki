@@ -12,12 +12,21 @@ Nota: ¿cómo se hacen indents en la wiki?  ¿? No lo sé
 {'biotope': {},
  'organisms': {'category_a' : {'category': 'Plants',
                                'number_of_organisms': fixed(10),
-                               'strength': gaussian(mean=10, variance=2),
-                               'photosynthesis_capacity': gausian(mean=20, variance=10)},
+                               'genes': {
+                                     'strength': gaussian(mean=10, variance=2),
+                                     'photosynthesis_capacity': gausian(mean=20, variance=10)},
+                               'status': {
+                                     'energy_reserve': 'float'}
+                              },
                'category_b' : {'category': 'Animals',
                                'number_of_organisms': fixed(10),
-                               'strength': gaussian(mean=10, variance=2),
-                               'speed': gaussian(mean=1, variance=1)}
+                               'genes': {
+                                     'strength': gaussian(mean=10, variance=2),
+                                     'speed': gaussian(mean=1, variance=1)},
+                               'status': {
+                                     'energy_reserve': 'float'}
+                               }
+
               },
   'outlays': {'living': linear_func{
                             'terms': [{'parameter': 'strength', 'coefficient': 1.0}, 
