@@ -12,6 +12,30 @@ Nota: ¿cómo se hacen indents en la wiki?  ¿? No lo sé
 {'biotope': {},
  'organisms': {'category_a' : {'category': 'Plants',
                                'number_of_organisms': fixed(10),
+                               'strength': gaussian(mean=10, variance=2),
+                               'photosynthesis_capacity': gausian(mean=20, variance=10)},
+               'category_b' : {'category': 'Animals',
+                               'number_of_organisms': fixed(10),
+                               'strength': gaussian(mean=10, variance=2),
                                'speed': gaussian(mean=1, variance=1)}
-              }
+              },
+  'outlays': {'living': linear_func{
+                            'terms': [{'parameter': 'strength', 'coefficient': 1.0}, 
+                                      {'parameter': 'photosynthesis_capacity', 'coefficient': -1.0},
+                                      {'parameter': 'speed', 'coefficient': 2.0},
+                                      {'parameter': None, 'coefficient': 5.0}]}
+              'hunting': linear_func{
+                            'terms': [{'parameter': 'strength', 'coefficient': 3.0}, 
+                                      {'parameter': 'speed', 'coefficient': 0.2}, 
+                                      {'parameter': None, 'coefficient': 5.0}]}
+              'moving': linear_func{
+                            'terms': [{'parameter': 'strength', 'coefficient': 1.0}, 
+                                      {'parameter': 'photosynthesis_capacity', 'coefficient': 25.0}, 
+                                      {'parameter': 'speed', 'coefficient': 5.0}, 
+                                      {'parameter': None, 'coefficient': 1.0}]}
+          
+
+
+                                    'photosynthesis_capacity
+  }
 }
